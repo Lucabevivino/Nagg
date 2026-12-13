@@ -16,3 +16,6 @@ CLAUDE.md
 __pycache__/
 .DS_Store
 demo_logs/
+
+# Generated experimental output (scripts/summarize_adherence.py --csv)
+results.csv
