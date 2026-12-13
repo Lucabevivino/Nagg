@@ -58,6 +58,19 @@ Before flashing the Hub, set your Wi-Fi credentials in `include/wifi_config.h` (
 
 Wiring and pins are documented in a comment block at the top of each `main.cpp`.
 
+#### Modes
+
+Both devices have a compile-time mode switch. Set it before flashing.
+
+**Hub — `DEMO` in `src/Hub/main.cpp`:**
+- `DEMO 0` — production: forwards clip events to the web server over HTTP.
+- `DEMO 1` — no server: skips the HTTP forward and logs over serial; pairing, schedules and the box-open cycle stay manual. *(current)*
+
+**Clip — `CLIP_MODE` in `lib/clip_comms/clip_comms.h`:**
+- `CLIP_MODE_REAL` (0) — production: real schedule + clock, deep sleep, hourly re-sync.
+- `CLIP_MODE_TEST` (1) — full features but shortened intervals so they can be observed in minutes. *(current)*
+- `CLIP_MODE_DEMO` (2) — joint demo with the Hub's `DEMO` flag: real schedule + clock + deep sleep, compressed timers.
+
 ### 2. Server and dashboard
 
 ```sh
