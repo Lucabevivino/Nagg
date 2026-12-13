@@ -1,4 +1,8 @@
-<table><tr><td><h1>Nagg</h1></td><td><img src="docs/nagg-logo.png" alt="Nagg logo" height="64"></td></tr></table>
+<img src="docs/nagg-logo.png" alt="Nagg logo" height="70" align="left" hspace="10" />
+
+# Nagg: a smart pill reminder
+
+<br clear="left" />
 
 A smart pill dispenser that reminds patients to take their medication and records whether they actually did. It is a two-device ESP32 system plus a Python web server and dashboard: a **Hub** next to the pills, a **Clip** mounted on each pill box, and a **dashboard** that shows adherence. The name comes from *nagging* — the box nags you until you take your pill.
 
