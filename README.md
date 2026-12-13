@@ -1,4 +1,4 @@
-# Nagg
+<table><tr><td><h1>Nagg</h1></td><td><img src="docs/nagg-logo.png" alt="Nagg logo" height="64"></td></tr></table>
 
 A smart pill dispenser that reminds patients to take their medication and records whether they actually did. It is a two-device ESP32 system plus a Python web server and dashboard: a **Hub** next to the pills, a **Clip** mounted on each pill box, and a **dashboard** that shows adherence. The name comes from *nagging* — the box nags you until you take your pill.
 
@@ -12,8 +12,6 @@ Built for the **Digital System Design** course at **Politecnico di Milano**, tau
 | Luca Bevivino | MSc Computer Science and Engineering |
 | Shashi Bhushan | MSc Computer Science and Engineering |
 | Beatrice Rossi | MSc Physics Engineering |
-
-![Nagg logo](docs/nagg-logo.png)
 
 ![The two Nagg devices: the Hub (controller with LCD) and the Clip (pill-box sensor).](docs/nagg-devices.jpeg)
 
