@@ -1,0 +1,52 @@
+analysis_id,original_file,current_archive_path,status,condition_or_treatment
+early,Testo incollato(3).txt,01_Optical_Characterization/01_Raw_serial_logs/B00_Preliminary_Characterization.txt,present; byte-identical to earlier archive,Unassigned early trace
+dark1,Testo incollato(4).txt,01_Optical_Characterization/01_Raw_serial_logs/B01.1_R01_Dark.txt,present; byte-identical to earlier archive,"Receiver only, covered"
+dark2,Testo incollato(5).txt,01_Optical_Characterization/01_Raw_serial_logs/B01.1_R02_Dark.txt,present; byte-identical to earlier archive,"Receiver only, covered"
+dark3,Testo incollato(6).txt,01_Optical_Characterization/01_Raw_serial_logs/B01.1_R03_Dark.txt,present; byte-identical to earlier archive,"Receiver only, covered"
+dark4,Testo incollato(7).txt,01_Optical_Characterization/01_Raw_serial_logs/B01.1_R04_Dark.txt,present; byte-identical to earlier archive,"Receiver only, covered"
+ambient1,Testo incollato(8).txt,01_Optical_Characterization/01_Raw_serial_logs/B01.2_R01_Ambient.txt,present; byte-identical to earlier archive,"Receiver only, uncovered"
+ambient2,Testo incollato(9).txt,01_Optical_Characterization/01_Raw_serial_logs/B01.2_R02_Ambient.txt,present; byte-identical to earlier archive,"Receiver only, uncovered"
+ambient3,Testo incollato(10).txt,01_Optical_Characterization/01_Raw_serial_logs/B01.2_R03_Ambient.txt,present; byte-identical to earlier archive,"Receiver only, uncovered"
+unshielded1,Testo incollato(20261125-160537).txt,01_Optical_Characterization/01_Raw_serial_logs/B01.3_Unshielded_R01.txt,present; byte-identical to earlier archive,"TX on, no deliberate target"
+unshielded2,Testo incollato(20261125-160753).txt,01_Optical_Characterization/01_Raw_serial_logs/B01.3_Unshielded_R02.txt,present; byte-identical to earlier archive,"TX on, no deliberate target"
+power_off,Testo incollato(20261125-161017).txt,01_Optical_Characterization/01_Raw_serial_logs/B01.3_Power_Off.txt,present; byte-identical to earlier archive,Shared 3.3 V removed
+loose,Testo incollato(20261125-161731).txt,01_Optical_Characterization/01_Raw_serial_logs/B01.3_Loose_Separator.txt,present; byte-identical to earlier archive,Loose paper; manipulation
+sandwich,Testo incollato(20261125-163544).txt,01_Optical_Characterization/01_Raw_serial_logs/B01.3_Fixed_Separator.txt,present; byte-identical to earlier archive,Four roll orientations
+reflection,Testo incollato(20261125-164012).txt,01_Optical_Characterization/01_Raw_serial_logs/B01.3_Reflection.txt,present; byte-identical to earlier archive,Dynamic white target
+BC,Testo incollato(20261125-165204).txt,01_Optical_Characterization/01_Raw_serial_logs/B01.3_BC_Orientation.txt,present; byte-identical to earlier archive,"Trimmed separator, alternating B/C"
+duplicate,Testo incollato(20261125-160934).txt,01_Optical_Characterization/01_Raw_serial_logs/B01.3_Unshielded_R02.txt,duplicate omitted; identical retained acquisition referenced,Identical to 160753; not counted
+distance_long,Testo incollato(20261125-173058).txt,01_Optical_Characterization/01_Raw_serial_logs/B01.4_R01_Long_Separator.txt,present; byte-identical to earlier archive,Final session; 200-sample capture labels
+distance_short,Testo incollato(20261125-174744).txt,01_Optical_Characterization/01_Raw_serial_logs/B01.4_R02_Short_Separator.txt,present; byte-identical to earlier archive,Rejected numerical commands; distance order provided by operator
+B03 E1,Testo incollato(20261125-180734).txt,02_Package_Integration/01_Raw_serial_logs/B03_E1_Initial_Mounted_Sensor.txt,present; byte-identical to earlier archive,"First flap-mounted, blister in"
+B03 E2,Testo incollato(20261125-181643).txt,02_Package_Integration/01_Raw_serial_logs/B03_E2_Variable_Orientation.txt,present; byte-identical to earlier archive,"Variable lighting orientation, loose clip, moving windows"
+B03 R01,Testo incollato(20261125-182219).txt,02_Package_Integration/01_Raw_serial_logs/B03_R01_Static_Angles.txt,present; byte-identical to earlier archive,"Secured clip, facing light, grouped static angles"
+B03 R02,Testo incollato(20261125-182951).txt,02_Package_Integration/01_Raw_serial_logs/B03_R02_Dynamic_Angles.txt,present; byte-identical to earlier archive,"Facing light, dynamic captures"
+B03 R03,Testo incollato(20261125-183418).txt,,original not available in either archive,Facing operator; hand/position changes
+B03 R04,Testo incollato(20261125-183804).txt,02_Package_Integration/01_Raw_serial_logs/B03_R04_One_Handed_Handling.txt,present; byte-identical to earlier archive,"One-handed, deliberate avoidance of obstruction"
+B03 R05,Testo incollato(20261125-184228).txt,02_Package_Integration/01_Raw_serial_logs/B03_R05_Natural_Handling.txt,present; byte-identical to earlier archive,Near-normal handling
+screen,Testo incollato(20261125-192856).txt,02_Package_Integration/01_Raw_serial_logs/B04_Threshold_Screening.txt,present; byte-identical to earlier archive,Two threshold-screening trials; earlier B03 rows ignored
+fault1,Testo incollato(20261126-161151).txt,07_Excluded_and_Diagnostic_Runs/fault1/fault1.txt,present; byte-identical to earlier archive,Exposed common 3.3 V reported; repaired later
+shared,Testo incollato(20261127-101547).txt,03_Arduino_Video_Experiments/01_Raw_serial_logs/B05_R02_and_ALT_Shared_Recording.txt,present; byte-identical to earlier archive,"Video 2 early; video 1 late, intervening unaligned segment"
+R03,Testo incollato(20261127-105312).txt,03_Arduino_Video_Experiments/01_Raw_serial_logs/B05_R03_Normal_Light.txt,present; byte-identical to earlier archive,"Normal lighting, selected orientation"
+R04,Testo incollato(20261127-112546).txt,03_Arduino_Video_Experiments/01_Raw_serial_logs/B05_R04_Normal_Light.txt,present; byte-identical to earlier archive,"Normal lighting, selected orientation; pre-video samples retained"
+R05,Testo incollato(20261127-134603).txt,03_Arduino_Video_Experiments/01_Raw_serial_logs/B05_R05_Low_Light.txt,present; byte-identical to earlier archive,"Reduced light, selected orientation"
+R06_interrupted,Testo incollato(20261127-135323).txt,07_Excluded_and_Diagnostic_Runs/R06_interrupted/interrupted.txt,present; byte-identical to earlier archive,Video not supplied at report time; normal portion then abnormal signal
+fault2,Testo incollato (2).txt,07_Excluded_and_Diagnostic_Runs/fault2/fault2.txt,present; byte-identical to earlier archive,Persistent alternating low signal; not normal optical dataset
+transition frames R05,B05_R05_low_light_transitions.csv,03_Arduino_Video_Experiments/03_Individual_transition_and_alignment_CSVs/B05_R05_low_light_transitions.csv,present; original derived transition table,"Candidate timestamps, inherited frame extraction; not new timing calibration"
+transition frames ALT,B05_video2_transitions.csv,,original not available in either archive,"Candidate timestamps, inherited frame extraction; not new timing calibration"
+transition frames R03,B05_video3_transitions.csv,,original not available in either archive,Original extraction; raw ADC rechecked from source log
+transition frames R04,B05_video4_transitions.csv,03_Arduino_Video_Experiments/03_Individual_transition_and_alignment_CSVs/B05_video4_transitions.csv,present; original derived transition table,Original extraction; raw ADC rechecked from source log
+B09 R01,Testo incollato(20261201-135318).txt,07_Excluded_and_Diagnostic_Runs/B09_R01/B09_R01.txt,present; byte-identical to earlier archive,Preliminary integration; excluded
+B09 R02,Testo incollato(20261201-140709).txt,05_Final_Prototype/01_Raw_serial_logs/B09_R02_Threshold_3443.txt,present; byte-identical to earlier archive,3443 live; included
+B09 R03,Testo incollato(20261201-143412).txt,05_Final_Prototype/01_Raw_serial_logs/B09_R03_Threshold_3443.txt,present; byte-identical to earlier archive,3443 live; included
+B09 R04,Testo incollato(20261201-145655).txt,05_Final_Prototype/01_Raw_serial_logs/B09_R04_Threshold_3800.txt,present; byte-identical to earlier archive,3800 live; replayed at 3443
+B05 R02 video,b02.angles video.mp4,03_Arduino_Video_Experiments/02_Original_videos/b05.angles video.mp4,present; byte-identical to earlier archive,Video ground truth or diagnostic recording
+B05 R03 video,b02.angles video3.mp4,03_Arduino_Video_Experiments/02_Original_videos/b05.angles video3.mp4,present; byte-identical to earlier archive,Video ground truth or diagnostic recording
+B05 R04 video,b02.angles video4.mp4,03_Arduino_Video_Experiments/02_Original_videos/b05.angles video4.mp4,present; byte-identical to earlier archive,Video ground truth or diagnostic recording
+B05 R05 video,b02.angles low light.mp4,03_Arduino_Video_Experiments/02_Original_videos/b05.angles low light.mp4,present; byte-identical to earlier archive,Video ground truth or diagnostic recording
+B09 R02 video,video2.mp4,05_Final_Prototype/02_Original_videos/video2.mp4,present; byte-identical to earlier archive,Video ground truth or diagnostic recording
+B09 R03 video,video3.mp4,05_Final_Prototype/02_Original_videos/video3.mp4,present; byte-identical to earlier archive,Video ground truth or diagnostic recording
+B09 R04 video,video4.mp4,05_Final_Prototype/02_Original_videos/video4.mp4,present; byte-identical to earlier archive,Video ground truth or diagnostic recording
+B05 ALT video,b02.angles video2.mp4,07_Excluded_and_Diagnostic_Runs/B05_ALT_reversed_orientation/b02.angles video2.mp4,present; byte-identical to earlier archive,Video ground truth or diagnostic recording
+B09 R01 video,video1.mp4,07_Excluded_and_Diagnostic_Runs/B09_R01/video1.mp4,present; byte-identical to earlier archive,Video ground truth or diagnostic recording
+Early exploratory video,WhatsApp Video 2026-11-25 at 15.00.41.mp4,,omitted from revised submission,Earlier qualitative recording; not a quantitative evaluation input

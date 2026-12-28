@@ -19,3 +19,9 @@ demo_logs/
 
 # Generated experimental output (scripts/summarize_adherence.py --csv)
 results.csv
+
+# Various documents
+docs/
+
+# Various Scripts
+scripts/

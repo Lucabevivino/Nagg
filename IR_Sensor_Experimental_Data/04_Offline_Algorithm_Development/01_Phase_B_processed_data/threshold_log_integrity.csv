@@ -1,0 +1,10 @@
+run,trial,rows,span_s,nonincreasing_timestamps,out_of_range_adc,threshold_state_mismatch,median_sample_interval_ms
+screen,1,175,8.704,0,0,0,50.0
+screen,2,2670,133.511,0,0,0,50.0
+fault1,1,2179,108.95,0,0,0,50.0
+shared,1,3375,168.778,0,0,0,50.0
+R03,1,1152,57.577,0,0,0,50.0
+R04,1,1045,52.224,0,0,0,50.0
+R05,1,837,41.82,0,0,0,50.0
+R06_interrupted,1,1284,64.179,0,0,0,50.0
+fault2,1,1929,96.445,0,0,0,50.0

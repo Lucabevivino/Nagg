@@ -1,0 +1,38 @@
+analysis_id,original_file,treatment
+early,Testo incollato(3).txt,Unassigned early trace
+dark1,Testo incollato(4).txt,"Receiver only, covered"
+dark2,Testo incollato(5).txt,"Receiver only, covered"
+dark3,Testo incollato(6).txt,"Receiver only, covered"
+dark4,Testo incollato(7).txt,"Receiver only, covered"
+ambient1,Testo incollato(8).txt,"Receiver only, uncovered"
+ambient2,Testo incollato(9).txt,"Receiver only, uncovered"
+ambient3,Testo incollato(10).txt,"Receiver only, uncovered"
+unshielded1,Testo incollato(20261125-160537).txt,"TX on, no deliberate target"
+unshielded2,Testo incollato(20261125-160753).txt,"TX on, no deliberate target"
+power_off,Testo incollato(20261125-161017).txt,Shared 3.3 V removed
+loose,Testo incollato(20261125-161731).txt,Loose paper; manipulation
+sandwich,Testo incollato(20261125-163544).txt,Four roll orientations
+reflection,Testo incollato(20261125-164012).txt,Dynamic white target
+BC,Testo incollato(20261125-165204).txt,"Trimmed separator, alternating B/C"
+duplicate,Testo incollato(20261125-160934).txt,Identical to 160753; not counted
+distance_long,Testo incollato(20261125-173058).txt,Final session; 200-sample capture labels
+distance_short,Testo incollato(20261125-174744).txt,Rejected numerical commands; distance order provided by operator
+B03 E1,Testo incollato(20261125-180734).txt,"First flap-mounted, blister in"
+B03 E2,Testo incollato(20261125-181643).txt,"Variable lighting orientation, loose clip, moving windows"
+B03 R01,Testo incollato(20261125-182219).txt,"Secured clip, facing light, grouped static angles"
+B03 R02,Testo incollato(20261125-182951).txt,"Facing light, dynamic captures"
+B03 R03,Testo incollato(20261125-183418).txt,Facing operator; hand/position changes
+B03 R04,Testo incollato(20261125-183804).txt,"One-handed, deliberate avoidance of obstruction"
+B03 R05,Testo incollato(20261125-184228).txt,Near-normal handling
+screen,Testo incollato(20261125-192856).txt,Two threshold-screening trials; earlier B03 rows ignored
+fault1,Testo incollato(20261126-161151).txt,Exposed common 3.3 V reported; repaired later
+shared,Testo incollato(20261127-101547).txt,"Video 2 early; video 1 late, intervening unaligned segment"
+R03,Testo incollato(20261127-105312).txt,"Normal lighting, selected orientation"
+R04,Testo incollato(20261127-112546).txt,"Normal lighting, selected orientation; pre-video samples retained"
+R05,Testo incollato(20261127-134603).txt,"Reduced light, selected orientation"
+R06_interrupted,Testo incollato(20261127-135323).txt,Video not supplied at report time; normal portion then abnormal signal
+fault2,Testo incollato (2).txt,Persistent alternating low signal; not normal optical dataset
+transition frames R05,B05_R05_low_light_transitions.csv,"Candidate timestamps, inherited frame extraction; not new timing calibration"
+transition frames ALT,B05_video2_transitions.csv,"Candidate timestamps, inherited frame extraction; not new timing calibration"
+transition frames R03,B05_video3_transitions.csv,Original extraction; raw ADC rechecked from source log
+transition frames R04,B05_video4_transitions.csv,Original extraction; raw ADC rechecked from source log

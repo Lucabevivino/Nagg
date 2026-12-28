@@ -1,0 +1,25 @@
+digital_cycle,state,sample_id,arduino_s,adc,estimated_frame_index_zero_based,estimated_video_s,window_start_s,window_end_s,status
+1,OPEN,204,10.204,3257,423,14.100,13.833,14.367,end-anchored estimate; bottom-line change unverified
+1,CLOSED,225,11.254,3643,455,15.167,14.900,15.433,end-anchored estimate; bottom-line change unverified
+2,OPEN,262,13.105,3421,510,17.000,16.733,17.267,end-anchored estimate; bottom-line change unverified
+2,CLOSED,292,14.606,3546,555,18.500,18.233,18.767,end-anchored estimate; bottom-line change unverified
+3,OPEN,323,16.156,3319,602,20.067,19.800,20.333,end-anchored estimate; bottom-line change unverified
+3,CLOSED,362,18.107,3559,661,22.033,21.767,22.300,end-anchored estimate; bottom-line change unverified
+4,OPEN,446,22.31,3384,787,26.233,25.967,26.500,end-anchored estimate; bottom-line change unverified
+4,CLOSED,474,23.71,3592,829,27.633,27.367,27.900,end-anchored estimate; bottom-line change unverified
+5,OPEN,520,26.011,3340,898,29.933,29.667,30.200,end-anchored estimate; bottom-line change unverified
+5,CLOSED,556,27.812,3449,952,31.733,31.467,32.000,end-anchored estimate; bottom-line change unverified
+6,OPEN,600,30.013,3309,1018,33.933,33.667,34.200,end-anchored estimate; bottom-line change unverified
+6,CLOSED,635,31.764,3483,1070,35.667,35.400,35.933,end-anchored estimate; bottom-line change unverified
+7,OPEN,684,34.216,3371,1144,38.133,37.867,38.400,end-anchored estimate; bottom-line change unverified
+7,CLOSED,716,35.816,3454,1192,39.733,39.467,40.000,end-anchored estimate; bottom-line change unverified
+8,OPEN,765,38.268,3354,1265,42.167,41.900,42.433,end-anchored estimate; bottom-line change unverified
+8,CLOSED,798,39.918,3712,1315,43.833,43.567,44.100,end-anchored estimate; bottom-line change unverified
+9,OPEN,852,42.62,3368,1396,46.533,46.267,46.800,end-anchored estimate; bottom-line change unverified
+9,CLOSED,886,44.321,3481,1447,48.233,47.967,48.500,end-anchored estimate; bottom-line change unverified
+10,OPEN,937,46.872,3289,1523,50.767,50.500,51.033,end-anchored estimate; bottom-line change unverified
+10,CLOSED,969,48.473,3566,1571,52.367,52.100,52.633,end-anchored estimate; bottom-line change unverified
+11,OPEN,1009,50.474,3354,1632,54.400,54.133,54.667,end-anchored estimate; bottom-line change unverified
+11,CLOSED,1038,51.924,3575,1675,55.833,55.567,56.100,end-anchored estimate; bottom-line change unverified
+12,OPEN,1081,54.075,3386,1740,58.000,57.733,58.267,end-anchored estimate; bottom-line change unverified
+12,CLOSED,1102,55.126,3584,1771,59.033,58.767,59.300,end-anchored estimate; bottom-line change unverified
