@@ -99,26 +99,25 @@ python3 simulate_clip.py close A1F3B2 --slot 1
 ## Repository layout
 
 ```
-src/Hub/main.cpp        Hub firmware (LCD + button menu, NVS pill list, HTTP forward)
-src/Clip/main.cpp       Clip firmware (sensor/buzzer/LED pins, deep-sleep scheduling)
-src/BenchIR/            standalone reflective-IR sensor bench
-lib/                    shared embedded libraries
-  clip_adherence/       box + intake state machines (open/closed, taken/missed)
-  clip_comms/           clip-side ESP-NOW + RTC persistence
-  hub_comms/            hub-side ESP-NOW + WiFi/NTP + HTTP forward
-  protocol/             shared Hub<->Clip wire types
-  clip_alarm/           LED + buzzer output driver
-  reliable_tx/          queued retransmit-until-ACK delivery
-  comms_ring/           inbound ESP-NOW ring buffer
-  node_management/      hub clip registry (persisted to NVS)
-  view_management/      menu/view library
-include/wifi_config.h   gitignored Wi-Fi credentials
-web/server/             Python server + API + simulate_clip.py
-web/frontend/           dashboard SPA (vanilla JS)
-flask_backend/          legacy standalone Flask logger (superseded)
-scripts/                IR bench tooling + Hub/Clip serial capture
-docs/                   papers, architecture diagrams, config reference
-platformio.ini          the three build environments
+src/Hub/main.cpp             Hub firmware (LCD + button menu, NVS pill list, HTTP forward)
+src/Clip/main.cpp            Clip firmware (sensor/buzzer/LED pins, deep-sleep scheduling)
+src/BenchIR/                 standalone reflective-IR sensor bench
+lib/                         shared embedded libraries
+  clip_adherence/            box + intake state machines (open/closed, taken/missed)
+  clip_comms/                clip-side ESP-NOW + RTC persistence
+  hub_comms/                 hub-side ESP-NOW + WiFi/NTP + HTTP forward
+  protocol/                  shared Hub<->Clip wire types
+  clip_alarm/                LED + buzzer output driver
+  reliable_tx/               queued retransmit-until-ACK delivery
+  comms_ring/                inbound ESP-NOW ring buffer
+  node_management/           hub clip registry (persisted to NVS)
+  view_management/           menu/view library
+include/wifi_config.h        gitignored Wi-Fi credentials
+web/server/                  Python server + API + simulate_clip.py
+web/frontend/                dashboard SPA (vanilla JS)
+flask_backend/               legacy standalone Flask logger (superseded)
+IR_Sensor_Experimental_Data/ IR sensor experiments
+platformio.ini               the three build environments
 ```
 
 ## Known limitations
